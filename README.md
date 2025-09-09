@@ -10,19 +10,22 @@ This project is a React application bootstrapped with [Vite](https://vitejs.dev/
 
 ## Steps to run the app
 
-1. Create clone of the repository
-  ```bash
-  git clone clone_url
-  cd robofriends
+1. Clone the repository
+   ```bash
+   git clone https://github.com/your-username/your-repo.git
+   cd robofriends
 
 2. Install dependencies
-  ```bash
-  npm install
+   ```bash
+   npm install
 
 3. Run the development server
-  ```bash
-  npm run dev
+   ```bash
+   npm run dev
 
-### After running the command, Vite will start a local dev server.
-### Open your browser and navigate to:
+### After running the command, vite will start a local dev server. 
+### open your browser and navigate to:
 👉 http://localhost:5173
+
+
+
